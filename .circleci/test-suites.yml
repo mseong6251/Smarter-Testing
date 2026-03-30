@@ -1,4 +1,4 @@
-# .circleci/test-suites.yml
+
 ---
 name: ci tests
 discover: npx jest --listTests
@@ -15,6 +15,7 @@ analysis: |
        && cat "$(dirname << outputs.lcov >>)"/*.info > << outputs.lcov >>
 outputs:
   junit: reports/test-results.xml
+  lcov: coverage/reports.lcov
 options:
   test-impact-analysis: true
   test-analysis-duration: 1

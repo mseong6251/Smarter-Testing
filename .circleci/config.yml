@@ -60,14 +60,11 @@ jobs:
           name: Install npm dependencies
           command: npm install
       - run:
-          name: Run Jest tests with Smarter Testing 2
+          name: Run Jest tests with Smarter Testing 
           command:
             circleci run testsuite "ci tests"
       - store_test_results:
           path: ./reports/
-      - store_artifacts:
-          path: ./reports/
-          destination: test-results
 
 workflows:
   testing:
