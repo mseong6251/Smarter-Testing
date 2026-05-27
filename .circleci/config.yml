@@ -6,7 +6,7 @@ parameters:
     default: "current"
 
 executors:
-  node-executor:
+  node-exe    cutor:
     docker:
       - image: cimg/node:18.17
     orking_directory: ~/project
