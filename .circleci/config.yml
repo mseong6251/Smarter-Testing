@@ -9,7 +9,7 @@ executors:
   node-executor:
     docker:
       - image: cimg/node:18.17
-    working_directory: ~/project
+    orking_directory: ~/project
 
 jobs:
   test:
